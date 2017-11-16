@@ -1,7 +1,7 @@
 Welcome to the Genius wiki!
 
 # Genius Design Documents 
-* MVP List 
+* [MVPs](https://github.com/JeffreyMJordan/Genius/wiki/MVP-List)
 * Wireframes 
 * Component Hierarchy
 * Sample State
