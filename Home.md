@@ -5,5 +5,5 @@ Welcome to the Genius wiki!
 * [Wireframes](https://github.com/JeffreyMJordan/Genius/wiki/Wireframes)
 * [Component Hierarchy](https://github.com/JeffreyMJordan/Genius/wiki/Component-Hierarchy)
 * [Sample State](https://github.com/JeffreyMJordan/Genius/wiki/Sample-State)
-* Routes
-* Schema
+* [Routes](https://github.com/JeffreyMJordan/Genius/wiki/Routes)
+* [Schema](https://github.com/JeffreyMJordan/Genius/wiki/Schema)
