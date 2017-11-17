@@ -10,4 +10,4 @@
 ## API Endpoints 
 * GET /api/annotations/:id
 * POST /api/annotations 
-* DELET /api/annotations
+* DELETE /api/annotations
