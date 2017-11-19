@@ -4,7 +4,7 @@
   * NavBar
   * Main Page 
     * Sign in modal 
-    *Sign up modal
+    * Sign up modal
   * Footer 
   * Song page
     * Song lyrics container (Wraps referent components around corresponding lyrics) 
