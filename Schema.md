@@ -42,6 +42,8 @@
 | ------------- |:-------------| :-----|
 |id| integer| not null, primary key|
 | fragment| string|not null, indexed |
+|start_idx| integer|not null, foreign_key|
+|end_idx| integer| not null, foreign_key|
 |creator_id| integer|not null, foreign key |
 |song_id|integer| not null, foreign key| 
 
