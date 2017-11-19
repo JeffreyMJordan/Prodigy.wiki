@@ -9,3 +9,6 @@
       * Referent (Attached around the fragments as an anchor tag)
     * Annotations container (when a referent is clicked, the referent's annotations are displayed here)
       * Annotation
+  * Artist page 
+  * Album page 
+
