@@ -5,14 +5,14 @@
 
   artists: {
     name: "Artist's name",
-    albums: ["Array containing the artist's albums"],
+    albums: ["Array containing the artist's album ids"],
     image_url: "self-explanatory",
     description: "Description of the artist's background"
   },
 
   albums: {
     name: "Album name",
-    songs: ["Array containging the song_ids"],
+    songs: ["Array containing the song_ids"],
     image_url: "self-explanatory",
     description: "Album description"
   },
