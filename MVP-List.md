@@ -5,10 +5,10 @@
 
 3. Hosting on Heroku
 
-4. Lyrics - users can add lyrics for various songs 
+4. Tracks - users can add lyrics for various tracks 
 
 5. Annotations - users can add annotations to lyrics 
 
 6. Voting - users can vote for their favorite annotations 
 
-7. Search songs - users can search for songs by keywords and artists
+7. Comments - Users can comment on certain annotations
