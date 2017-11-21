@@ -3,28 +3,28 @@
 ```{ 
  entities: {
 
-  artist: {
+  artists: {
     name: "Artist's name",
     albums: ["Array containing the artist's albums"],
     image_url: "self-explanatory",
     description: "Description of the artist's background"
   },
 
-  album: {
+  albums: {
     name: "Album name",
     songs: ["Array containging the song_ids"],
     image_url: "self-explanatory",
     description: "Album description"
   },
 
-  song: {
+  songs: {
     referents: ["Array of a song's associated referents"],
     artist_id: "self-explanatory",
     album_id: "self-explanatory",
     lyrics: "Text of the song's lyrics"
   },
 
-  referent: {
+  referents: {
     fragment: "This is the lyric snippet that the referent is attached to",
     start_idx: "Starting index in the corresponding lyrics",
     end_idx: "Ending index in the corresponding lyrics",
@@ -33,14 +33,14 @@
     annotations: ["An array containing associated annotation objects"]
   },
 
-  annotation: {
+  annotations: {
     referent_id: "The referent_id that the annotation is associated with",
     author_id: "ID of the author",
     text: "Body of the annotation",
     vote_total: "(upvotes - downvotes)"
   },
 
-  user: {
+  users: {
    user_id: {
     id: 14 
     username: "lil_pump"
@@ -54,9 +54,7 @@
  ui: {}
 
  session: {
-  id: 14,
-  username: "lil_pump",
-  profile_img: 'url
+  current_user: (user_id)
  }
 
 }
