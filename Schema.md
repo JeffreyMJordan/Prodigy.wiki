@@ -55,7 +55,17 @@
 |author_id| integer| not null, foreign key|
 |body|text||
 
+## `comments`
+| Column name   | data type     |details|
+| ------------- |:-------------| :-----|
+| id| integer| not null, primary key| 
+| annotation_id| integer| not null, foreign key| 
+|author_id| integer| not null, foreign key|
+|body|text||
 
-
-
-
+## `upvotes`
+| Column name   | data type     |details|
+| ------------- |:-------------| :-----|
+|id|integer|not null, primary key| 
+|annotation_id|integer|not null, foreign key|
+|user_id|integer|integer|not null, foreign key|
